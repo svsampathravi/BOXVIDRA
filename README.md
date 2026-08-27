@@ -1,9 +1,9 @@
 # BOXVIDRA
-![logo](https://github.com/AGENT404TRD/BOXVIDRA-EMULATOR-BETA-/assets/158003190/8ddfaff0-ca0b-4196-8f45-b935cecd37ad)
+![logo](https://github.com/svsampathravi/BOXVIDRA-EMULATOR-BETA-/assets/158003190/8ddfaff0-ca0b-4196-8f45-b935cecd37ad)
 
 if you have root and run it it will automatically install steam linux
 
-**BOXVIDRA EMULATOR** is a project created by [AGENT 404 (The owner and the main developer)], [Shaahad Hossam Mustafa Ahmed Abdel Salam (The second owner and the second main developer)], [AGENT 301], [AGENT 202], [AGENT 17]
+**BOXVIDRA EMULATOR** is a project created by [svsampathravi (The owner and the main developer)], 
 This emulator works with xfce4, box64, and box86, and contains many features that make it a real PC emulator, such as themes, browsers, programs, running PC games, etc..
 
 
@@ -17,7 +17,7 @@ This emulator works with xfce4, box64, and box86, and contains many features tha
 
 ```bash
 
-curl -s -o ~/x https://raw.githubusercontent.com/Chrisklucik0/BOXVIDRA-EMULATOR/main/install && . ~/x
+curl -s -o ~/x https://raw.githubusercontent.com/svsampathravi/BOXVIDRA-EMULATOR/main/install && . ~/x
 
 ```
 
@@ -55,7 +55,7 @@ You can change the theme you want with a wide library of themes :
 
 * `Windows 10 Theme Red, Gaming Theme`
   
-![Windows10red](https://github.com/AGENT404TRD/BOXVIDRA-EMULATOR-BETA-/assets/158003190/17f82cf3-a347-4535-b015-8f121ae4c583)
+![Windows10red](https://github.com/svsampathrravi/BOXVIDRA-EMULATOR-BETA-/assets/158003190/17f82cf3-a347-4535-b015-8f121ae4c583)
 
 * `Windows 10 Purple, Space Theme`
 
@@ -64,11 +64,11 @@ You can change the theme you want with a wide library of themes :
   
 * `Windows 7 Theme`
   
-![IMG_20240614_023354_471](https://github.com/AGENT404TRD/BOXVIDRA-EMULATOR-BETA-/assets/158003190/86caa66a-b530-4858-aef0-584663e61155)
+![IMG_20240614_023354_471](https://github.com/svsampathravi/BOXVIDRA-EMULATOR-BETA-/assets/158003190/86caa66a-b530-4858-aef0-584663e61155)
 
 * `Windows 95 Theme`
   
-![windowsXP](https://github.com/AGENT404TRD/BOXVIDRA-EMULATOR-BETA-/assets/158003190/7baa170d-7356-49f2-97f0-0eda7f4e87ee)
+![windowsXP](https://github.com/svsampathravi/BOXVIDRA-EMULATOR-BETA-/assets/158003190/7baa170d-7356-49f2-97f0-0eda7f4e87ee)
 
 
 
